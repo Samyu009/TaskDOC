@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Samyuktha</title>
+
+    <style>
+        body {
+            text-align: center;
+            background-color: lavender;
+            font-family: Arial;
+            padding-top: 100px;
+        }
+
+        h1 {
+            color: purple;
+        }
+
+        button {
+            font-size: 35px;
+            padding: 10px;
+            cursor: pointer;
+            border: none;
+            background: white;
+            border-radius: 10px;
+        }
+
+        #message {
+            color: darkmagenta;
+            font-size: 25px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome Samyuktha ❤️</h1>
+
+    <h3>Click any emoji to see your message!</h3>
+
+    <button onclick="showMessage('You are amazing! ❤️')">😊</button>
+
+    <button onclick="showMessage('Keep smiling always! 😍')">😍</button>
+
+    <button onclick="showMessage('You are special! 🥰')">🥰</button>
+
+    <button onclick="showMessage('Never stop dreaming! 🌸')">🌸</button>
+
+    <p id="message"></p>
+
+    <script>
+        function showMessage(text) {
+            document.getElementById("message").innerHTML = text;
+        }
+    </script>
+
+</body>
+</html>
+
