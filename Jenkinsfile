@@ -6,8 +6,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git branch: 'main',
-                    url: 'https://github.com/Samyu009/TaskDOC.git'
+                checkout scm
             }
         }
 
